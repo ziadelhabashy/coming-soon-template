@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ziadelhabashy.github.io/coming-soon-template/sitemap.xml

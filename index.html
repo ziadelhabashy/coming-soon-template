@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coming Soon Launch Page with Countdown – Free HTML Template</title>
+<meta name="description" content="A bold coming soon page with a live countdown to your launch date and an email signup form. Free, one-file HTML template for products, shops, events and websites.">
+<meta name="keywords" content="coming soon page, launch page template, countdown landing page, email signup page, under construction page, pre-launch page, free html template">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://ziadelhabashy.github.io/coming-soon-template/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Coming Soon Launch Page with Countdown – Free HTML Template">
+<meta property="og:description" content="A bold coming soon page with a live countdown to your launch date and an email signup form.">
+<meta property="og:url" content="https://ziadelhabashy.github.io/coming-soon-template/">
+<meta property="og:image" content="https://ziadelhabashy.github.io/coming-soon-template/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #1F3BFF;
+    --ink: #FFFFFF;
+    --soft: rgba(255, 255, 255, .72);
+    --accent: #FFE14D;
+    --deep: #0B1A99;
+  }
+  * { box-sizing: border-box; min-width: 0; }
+  html, body { min-height: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.55 "Inter", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+    display: flex; flex-direction: column;
+    min-height: 100vh; min-height: 100dvh;
+  }
+  .wrap { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 1.25rem; }
+
+  header { padding: 1.4rem 0; }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .logo { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 1.3rem; display: flex; align-items: center; gap: .55rem; }
+  .logo i { width: 26px; height: 26px; border-radius: 8px; background: var(--accent); display: inline-block; }
+  .badge { font-size: .85rem; font-weight: 600; background: rgba(255, 255, 255, .14); padding: .35rem .8rem; border-radius: 999px; }
+
+  main { flex: 1; display: flex; align-items: center; padding: 2rem 0 3rem; }
+  h1 {
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    font-size: clamp(2.6rem, 10vw, 5.4rem);
+    line-height: 1;
+    letter-spacing: -.02em;
+    margin: 0;
+    max-width: 14ch;
+  }
+  .lead { font-size: clamp(1.05rem, 3.5vw, 1.25rem); color: var(--soft); max-width: 38rem; margin: 1.2rem 0 0; }
+
+  .clock { display: flex; gap: clamp(.4rem, 2vw, .7rem); margin: 2.2rem 0; }
+  .unit {
+    background: var(--deep);
+    border-radius: 16px;
+    padding: .9rem clamp(.6rem, 2.5vw, 1rem) .7rem;
+    min-width: 0;
+    flex: 1 1 0;
+    max-width: 150px;
+  }
+  .unit b {
+    display: block;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(1.8rem, 8vw, 3.6rem);
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .unit span { font-size: .85rem; color: var(--soft); }
+  .launched { font-family: "Space Grotesk", sans-serif; font-size: clamp(1.6rem, 6vw, 2.4rem); color: var(--accent); margin: 2rem 0; }
+
+  form { display: flex; flex-wrap: wrap; gap: .6rem; max-width: 520px; }
+  label.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  input[type=email] {
+    flex: 1 1 240px;
+    font: inherit; font-size: 16px;
+    min-height: 52px;
+    padding: 0 1.1rem;
+    border-radius: 999px;
+    border: 2px solid transparent;
+    background: #fff; color: #111;
+  }
+  input[type=email]:focus { outline: none; border-color: var(--accent); }
+  button {
+    font: inherit; font-weight: 600;
+    min-height: 52px;
+    padding: 0 1.5rem;
+    border-radius: 999px;
+    border: 0;
+    background: var(--accent); color: #111;
+    cursor: pointer;
+    transition: transform .15s;
+  }
+  button:active { transform: scale(.97); }
+  button:focus-visible, a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  button[disabled] { opacity: .7; cursor: default; }
+  .msg { font-size: .95rem; margin: .7rem 0 0; min-height: 1.5em; color: var(--accent); }
+  .small { font-size: .85rem; color: var(--soft); margin: .2rem 0 0; }
+
+  footer { padding: 1.4rem 0 1.8rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .8rem; color: var(--soft); font-size: .9rem; }
+  .social { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .social a { color: var(--ink); text-decoration: none; font-weight: 500; padding: .45rem .9rem; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .35); }
+  .social a:hover { background: rgba(255, 255, 255, .12); }
+
+  .orb { position: fixed; z-index: -1; border-radius: 50%; background: var(--deep); width: 70vmax; height: 70vmax; right: -30vmax; bottom: -35vmax; }
+  .orb.two { background: var(--accent); width: 16vmax; height: 16vmax; right: 8vmax; bottom: auto; top: 12vh; opacity: .9; }
+  @media (max-width: 700px) { .orb.two { display: none; } }
+</style>
+</head>
+<body>
+<div class="orb"></div><div class="orb two"></div>
+
+<header>
+  <div class="wrap">
+    <div class="logo"><i></i><span id="brand"></span></div>
+    <span class="badge" id="badge"></span>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <h1 id="headline"></h1>
+    <p class="lead" id="lead"></p>
+
+    <div class="clock" id="clock" role="timer" aria-live="off">
+      <div class="unit"><b id="d">00</b><span>days</span></div>
+      <div class="unit"><b id="h">00</b><span>hours</span></div>
+      <div class="unit"><b id="m">00</b><span>minutes</span></div>
+      <div class="unit"><b id="s">00</b><span>seconds</span></div>
+    </div>
+    <p class="launched" id="launched" hidden></p>
+
+    <form id="signup" novalidate>
+      <label class="sr" for="email">Email address</label>
+      <input type="email" id="email" name="email" autocomplete="email" required>
+      <button type="submit" id="go"></button>
+    </form>
+    <p class="msg" id="msg" role="status"></p>
+    <p class="small" id="privacy"></p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span id="copy"></span>
+    <nav class="social" id="social" aria-label="Social links"></nav>
+  </div>
+</footer>
+
+<script>
+{
+  // ============ EDIT THIS: everything about your launch is here ============
+  const CONFIG = {
+    BRAND: 'Your Brand',
+    BADGE: 'Launching soon',
+    HEADLINE: 'Something new is on its way.',
+    LEAD: 'We are putting the finishing touches on it. Leave your email and you will be the first to know when we open.',
+
+    // Launch date and time, in the format YYYY-MM-DDTHH:MM:SS
+    // Add a time zone at the end, like +02:00 for Cairo, or leave it off to use the visitor's own time.
+    LAUNCH: '2027-03-01T10:00:00+02:00',
+    LAUNCHED_TEXT: 'We are live! Come take a look.',
+
+    // Email signup
+    PLACEHOLDER: 'you@example.com',
+    BUTTON: 'Notify me',
+    THANKS: 'Thank you! We will email you on launch day.',
+    PRIVACY: 'No spam. Just one email when we launch.',
+    // Where emails are sent. Make a free form at formspree.io and paste its link here,
+    // like 'https://formspree.io/f/abcdwxyz'. Leave '' to try the page without saving emails.
+    FORM_ENDPOINT: '',
+
+    SOCIAL: [
+      { label: 'Instagram', url: 'https://instagram.com/' },
+      { label: 'TikTok', url: 'https://tiktok.com/' },
+      { label: 'Email us', url: 'mailto:hello@example.com' }
+    ],
+    COPYRIGHT: '© 2027 Your Brand'
+  };
+  // =========================================================================
+
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  document.title = CONFIG.BRAND + ' – ' + CONFIG.BADGE;
+  $('brand').textContent = CONFIG.BRAND;
+  $('badge').textContent = CONFIG.BADGE;
+  $('headline').textContent = CONFIG.HEADLINE;
+  $('lead').textContent = CONFIG.LEAD;
+  $('email').placeholder = CONFIG.PLACEHOLDER;
+  $('go').textContent = CONFIG.BUTTON;
+  $('privacy').textContent = CONFIG.PRIVACY;
+  $('copy').textContent = CONFIG.COPYRIGHT;
+  $('launched').textContent = CONFIG.LAUNCHED_TEXT;
+  $('social').innerHTML = CONFIG.SOCIAL.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join('');
+
+  // Countdown
+  const target = new Date(CONFIG.LAUNCH).getTime();
+  const pad = n => String(n).padStart(2, '0');
+  let timer;
+  const tick = () => {
+    const left = target - Date.now();
+    if (!(left > 0)) {
+      clearInterval(timer);
+      $('clock').hidden = true;
+      $('launched').hidden = false;
+      return;
+    }
+    const sec = Math.floor(left / 1000);
+    $('d').textContent = pad(Math.floor(sec / 86400));
+    $('h').textContent = pad(Math.floor(sec / 3600) % 24);
+    $('m').textContent = pad(Math.floor(sec / 60) % 60);
+    $('s').textContent = pad(sec % 60);
+  };
+  tick();
+  timer = setInterval(tick, 1000);
+
+  // Signup
+  $('signup').addEventListener('submit', async e => {
+    e.preventDefault();
+    const email = $('email').value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      $('msg').textContent = 'Please enter a valid email address.';
+      $('email').focus();
+      return;
+    }
+    $('go').disabled = true;
+    if (!CONFIG.FORM_ENDPOINT) {
+      $('msg').textContent = CONFIG.THANKS + ' (Preview: add your FORM_ENDPOINT to collect emails.)';
+      $('signup').reset();
+      $('go').disabled = false;
+      return;
+    }
+    try {
+      const res = await fetch(CONFIG.FORM_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email })
+      });
+      if (!res.ok) throw new Error(res.status);
+      $('msg').textContent = CONFIG.THANKS;
+      $('signup').reset();
+    } catch (err) {
+      $('msg').textContent = 'Sorry, that did not go through. Please try again in a moment.';
+    }
+    $('go').disabled = false;
+  });
+}
+</script>
+</body>
+</html>
